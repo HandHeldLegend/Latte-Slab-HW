@@ -1,0 +1,110 @@
+(footprint "KSC-TE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.05 -3.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5d5d8a57-c9fe-4d88-b77e-db1ce069b8d6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "KSC-TE"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8c89eea7-4bf7-450b-9eb4-f13873a4fe6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12a9de68-f8bb-4433-beda-590bce484e20")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "365c07f1-fa89-4a7b-a4d4-54455fa7d296")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3a002510-f638-4ee8-8220-e005a1ed8332")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.9 -2)
+		(size 2.8 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "a4b54101-03a9-4636-8c45-41c1e0ec1956")
+	)
+	(pad "1" smd roundrect
+		(at 2.9 -2)
+		(size 2.8 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "5d0ec41b-dabd-47d8-9f2b-9fa207016b59")
+	)
+	(pad "2" smd roundrect
+		(at -2.9 2)
+		(size 2.8 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "21ea69ab-409d-4e2f-b7c7-01538d91d7e5")
+	)
+	(pad "2" smd roundrect
+		(at 2.9 2)
+		(size 2.8 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "fb5a9e5c-5b9c-41dc-b88f-b24a50687519")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/models/KSC2TE01JLFS.stp"
+		(offset
+			(xyz 0 0 2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
